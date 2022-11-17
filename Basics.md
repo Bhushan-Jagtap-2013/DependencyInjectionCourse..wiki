@@ -17,3 +17,11 @@ Inversion of control
 
 # Registering a service
 - Using top level statement feature and builder pattern
+- Order of service registration is not important before build is called.
+
+# Components of DI package
+- IServiceCollection -> Register the service.
+- IServiceProvider -> Resolves service instance.
+
+# Single Responsibility Principle
+- Every module, class or function in a computer program should have a responsibility over a single part of that program. 

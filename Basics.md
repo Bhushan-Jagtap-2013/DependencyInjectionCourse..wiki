@@ -12,3 +12,8 @@ Solutions
 - Interface abstraction/create interface.
 - Inverting control with construction injection/pass dependencies as parameter.
 
+Inversion of control
+- In above scenario, Inversion of control of dependency creation
+
+# Registering a service
+- Using top level statement feature and builder pattern

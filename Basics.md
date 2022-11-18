@@ -25,3 +25,5 @@ Inversion of control
 
 # Single Responsibility Principle
 - Every module, class or function in a computer program should have a responsibility over a single part of that program. 
+
+# Plain old CLR object (POCO) - Class without logic. Only with data.

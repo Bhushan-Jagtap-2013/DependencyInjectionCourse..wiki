@@ -20,3 +20,6 @@
   - Object should be thread safe.
   - Suitable for stateless functions and caches.
   - Consider memory consumption vs frequency of use.
+- Problems
+  - Memory leaks if object allocates small amount of memory over large period of time.
+  - Avoid single if service is used infrequently.

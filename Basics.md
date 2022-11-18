@@ -27,3 +27,8 @@ Inversion of control
 - Every module, class or function in a computer program should have a responsibility over a single part of that program. 
 
 # Plain old CLR object (POCO) - Class without logic. Only with data.
+
+# How to decide to inject the object?
+- Does object creation affect testability of the class? Does logical behavior of calls under test changes?
+- Do not inject primitive data types.
+- We do we call any method of object? if yes then it can be considered as dependency.

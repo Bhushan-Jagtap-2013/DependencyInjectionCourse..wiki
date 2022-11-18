@@ -32,4 +32,4 @@
   - Component in request lifecycle uses same dependency instance
   - Useful when service required by multiple consumers per request.
      - Example - Entity framework DbContext. Tracks changes across single request.
-  - **Scoped should not be captured/stored in singleton service to allow garbage collection. **
+  - **Scoped should not be captured/stored in singleton service to allow garbage collection.**

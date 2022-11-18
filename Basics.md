@@ -32,3 +32,7 @@ Inversion of control
 - Does object creation affect testability of the class? Does logical behavior of calls under test changes?
 - Do not inject primitive data types.
 - We do we call any method of object? if yes then it can be considered as dependency.
+
+
+# Options Pattern
+Use options pattern to pass configuration values.

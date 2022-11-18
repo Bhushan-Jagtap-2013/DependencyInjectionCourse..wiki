@@ -26,7 +26,8 @@ Inversion of control
 # Single Responsibility Principle
 - Every module, class or function in a computer program should have a responsibility over a single part of that program. 
 
-# Plain old CLR object (POCO) - Class without logic. Only with data.
+# Plain old CLR object (POCO)
+- Class without logic. Only with data.
 
 # How to decide to inject the object?
 - Does object creation affect testability of the class? Does logical behavior of calls under test changes?

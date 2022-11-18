@@ -33,3 +33,9 @@
   - Useful when service required by multiple consumers per request.
      - Example - Entity framework DbContext. Tracks changes across single request.
   - **Scoped should not be captured/stored in singleton service to allow garbage collection.**
+
+# Caution: Captive Dependencies
+- Service should not depend on service with a lifetime shorter than its own. (Singlton -> Transient)
+- Issues
+   - Accidental sharing of non-thread-safe service between threads.
+   - Objects living longer than their expected lifetime.

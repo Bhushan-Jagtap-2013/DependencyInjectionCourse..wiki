@@ -23,3 +23,13 @@
 - Problems
   - Memory leaks if object allocates small amount of memory over large period of time.
   - Avoid single if service is used infrequently.
+
+# Scoped Services
+- Middle ground between transient and singleton.
+- An instance per scope (In ASP.net its request scope).
+- Uses
+  - Since one instance per scope, don't need to be thread safe
+  - Component in request lifecycle uses same dependency instance
+  - Useful when service required by multiple consumers per request.
+     - Example - Entity framework DbContext. Tracks changes across single request.
+  - **Scoped should not be capture/stored in singleton service to allow garbage collection.**

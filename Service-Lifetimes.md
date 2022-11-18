@@ -39,3 +39,6 @@
 - Issues
    - Accidental sharing of non-thread-safe service between threads.
    - Objects living longer than their expected lifetime.
+
+# Dispose Pattern
+- Implement IDisposable. 

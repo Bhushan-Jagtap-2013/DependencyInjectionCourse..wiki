@@ -20,3 +20,4 @@
 # Access multiple implementations of service
 - If we directly access multiple implementations then we only get last registered service.
 - To access all use IEnumerable< Type > during constructor injection.
+- Use this pattern to add more and more rule to test against. Each rule will be a separate service.

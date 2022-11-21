@@ -12,3 +12,4 @@
 # Add vs tryAdd
 - If there are multiple add for same service then last one wins.
 - TryAdd will not add service if it's already registered.
+- Note: Both the old and new registered objects will remain the IServiceCollections in service object.

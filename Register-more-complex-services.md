@@ -21,3 +21,7 @@
 - If we directly access multiple implementations then we only get last registered service.
 - To access all use IEnumerable< Type > during constructor injection.
 - Use this pattern to add more and more rule to test against. Each rule will be a separate service.
+
+# Problem with multiple implementations with add
+- This will allow multiple of same implementations to be registered.
+- Use TryAddEnumerable() to avoid same implementation to be added twice.

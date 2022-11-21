@@ -8,3 +8,6 @@
    > ServiceDescriptor.Describe()
 
    > ServiceDescriptor.Singleton
+
+# Add vs tryAdd
+- If there are multiple add for same service then last one wins.

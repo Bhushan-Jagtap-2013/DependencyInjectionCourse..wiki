@@ -25,3 +25,15 @@
 # Problem with multiple implementations with add
 - This will allow multiple of same implementations to be registered.
 - Use TryAddEnumerable() to avoid same implementation to be added twice.
+
+# Implementation factory
+- Provides complete control over creation of implementation type.
+- Provide Func delegate to control the process.
+- Forwarding Registration
+
+# Class with two interfaces
+ - If we try to create instance of tow interfaces, two different objects will be created.
+ - To Solve this, create object manually and pass it during instance creation at dependency injection time.
+  > var greetingService = new GreetingService(builder.Environment);
+  > services.TryAddSingleton<IHomePaggeGreetingService>(greetingService);
+  > services.TryAddSingleton<ILoggedInUserGreetingSErvice(greeingService);

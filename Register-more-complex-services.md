@@ -16,3 +16,7 @@
 
 # Services.Replace Services.RemoveAll
 - To replace and remove the service with new implementation.
+
+# Access multiple implementations of service
+- If we directly access multiple implementations then we only get last registered service.
+- To access all use IEnumerable< Type > during constructor injection.

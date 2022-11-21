@@ -11,3 +11,4 @@
 
 # Add vs tryAdd
 - If there are multiple add for same service then last one wins.
+- TryAdd will not add service if it's already registered.

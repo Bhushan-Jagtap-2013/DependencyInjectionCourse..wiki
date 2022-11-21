@@ -3,8 +3,8 @@
 - Provided by IServiceCollection and IServiceProvider.
 - Includes information about type of service, implementation of service, life time.
 - Service descriptors creation
-> new ServiceDescriptor()
+   > new ServiceDescriptor()
 
-> ServiceDescriptor.Describe()
+   > ServiceDescriptor.Describe()
 
-> ServiceDescriptor.Singleton
+   > ServiceDescriptor.Singleton

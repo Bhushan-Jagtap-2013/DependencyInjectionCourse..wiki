@@ -1,1 +1,10 @@
-Test
+# Service Descriptors
+- Services descriptors contains information about registered services.
+- Provided by IServiceCollection and IServiceProvider.
+- Includes information about type of service, implementation of service, life time.
+- Service descriptors creation
+> new ServiceDescriptor()
+
+> ServiceDescriptor.Describe()
+
+> ServiceDescriptor.Singleton

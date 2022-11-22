@@ -22,3 +22,6 @@
 - To create object, use app.UseMiddleWare<LastRequestMiddleware>
 - Middleware object are singleton and will be present for entire lifetime of application.
 - **For per request scope, use Invoke\InvokeAsyc instead of constructor.**
+
+# Factory based middleware
+-
